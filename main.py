@@ -57,3 +57,7 @@ while True:
     elif command == "reboot":
         shutdownos()
         bootos()
+
+    else:
+        print("Command not found: {command}")
+        print("Type 'help' for available commands.")
