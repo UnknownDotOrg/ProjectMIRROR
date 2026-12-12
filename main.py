@@ -59,5 +59,5 @@ while True:
         bootos()
 
     else:
-        print("Command not found: {command}")
+        print("Command not found: " + command)
         print("Type 'help' for available commands.")
