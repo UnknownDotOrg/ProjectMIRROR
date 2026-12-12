@@ -66,3 +66,6 @@ PS: those download methods are from the official Git website [https://www.git-sc
 ## Launching ProjectMIRROR
 Use the command `python3 main.py`to launch it. I'm too lazy to put the Python3 download links so figure it out yourself lol sry
 
+## Warnings
+Do NOT look at the code of ProjectMIRROR to cheat: it could ruin the experience!
+But I'm not your mom or dad, so DO WHATEVER THE HECK YOU WANT!
